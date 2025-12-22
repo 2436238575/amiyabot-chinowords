@@ -37,6 +37,7 @@ bot = PluginInstance(
     name='兔妈语录',
     version='0.1.0',
     plugin_id='amiyabot-chinowords',
+    plugin_type='',
     description='兔妈语录',
     document=f'{plugin_dir}/README.md'
 )
